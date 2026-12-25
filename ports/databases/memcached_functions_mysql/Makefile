@@ -2,8 +2,8 @@ COMMENT =		memcached user defined functions for MariaDB/MySQL
 
 GH_ACCOUNT =		echoCTF
 GH_PROJECT =		memcached_functions_mysql
-GH_COMMIT =		f6be465b522ce693a67a9d60f4df3fb1b7e58403
-DISTNAME =		memcached_functions_mysql-1.1.20261102
+GH_COMMIT =		1e479d9e1a40dd4ca37eaae7944e31ae89b2421e
+DISTNAME =		memcached_functions_mysql-1.1.20261225
 
 CATEGORIES =		databases
 
